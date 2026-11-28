@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: mp204-svc
+  labels:
+    app: mp204-api
+spec:
+  type: ClusterIP
+  selector:
+    app: mp204-api
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8000
+      name: http
