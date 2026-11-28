@@ -41,22 +41,22 @@ tracking:
   experiment_name: "mp204_cold_storage"
   best_run_id: "1ca43e4f6352478aa03ddeaafc98c186"        # the MLflow run id of your v1 model
   registered_model_name: "mp204_model"
-  champion_version: 1
+  champion_version: 2
 
 monitoring:
   psi:                     # cleaned train.csv vs later.csv, 10 bins
-    storage_days: null
-    temp_set_c: null
-    humidity_pct: null
-    power_cuts_hours: null
-    bag_weight_kg: null
-    door_openings_per_day: null
-  most_drifted_feature: null
+    storage_days: 3.5618
+    temp_set_c: 0.0987
+    humidity_pct: 0.0276
+    power_cuts_hours: 0.0668
+    bag_weight_kg: 0.0198
+    door_openings_per_day: 0.2628
+  most_drifted_feature: "storage_days"
   mae_by_group:            # v1 on later.csv, per value of chamber
-    'Chamber 1': null
-    'Chamber 2': null
-    'Chamber 3': null
-  worst_served_group: null
-  mae_v1_on_check: null    # v1 on the last 30% of later.csv (by date)
-  mae_v2_on_check: null    # v2 on the same rows
-  decision: null           # promote or keep
+    'Chamber 1': 0.7331
+    'Chamber 2': 0.6778
+    'Chamber 3': 4.0346
+  worst_served_group: "Chamber 3"
+  mae_v1_on_check: 1.4118    # v1 on the last 30% of later.csv (by date)
+  mae_v2_on_check: 1.0005    # v2 on the same rows
+  decision: "promote"           # promote or keep
