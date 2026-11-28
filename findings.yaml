@@ -38,10 +38,10 @@ data_issues:
     true_levels: null      # how many real categories there are after cleaning
 
 tracking:
-  experiment_name: null
-  best_run_id: null        # the MLflow run id of your v1 model
-  registered_model_name: null
-  champion_version: null
+  experiment_name: "mp204_cold_storage"
+  best_run_id: "1ca43e4f6352478aa03ddeaafc98c186"        # the MLflow run id of your v1 model
+  registered_model_name: "mp204_model"
+  champion_version: 1
 
 monitoring:
   psi:                     # cleaned train.csv vs later.csv, 10 bins
